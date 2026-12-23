@@ -1,2 +1,2 @@
 #!/bin/sh
-sudo pacman -S --noconfirm --needed nodejs
+sudo pacman -S --noconfirm --needed nodejs npm

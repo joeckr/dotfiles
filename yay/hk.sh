@@ -1,2 +1,2 @@
 #!/bin/sh
-yay -S --noconfirm hk-bin
+yay -S --noconfirm --needed pkl-bin hk-bin
