@@ -77,4 +77,8 @@ sh angular-cli.sh   # CLI tools for Angular framework
 sh nodemon.sh       # Recompiles Node code as you make changes
 sh vue-cli.sh       # CLI tools for Vue framework
 
+# Omarchy configs
+cd ../omarchy || exit
+sh hypr.sh          # Hyprland configuration overrides
+
 reboot

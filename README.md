@@ -38,6 +38,7 @@ To avoid monolithic, inflexible setups, software installations are split into in
 ├── dnf/                   # Fedora native RPM packages and repository setups
 ├── flatpak/               # Flathub sandboxed desktop applications
 ├── npm/                   # Global Node.js utilities and CLIs
+├── omarchy/               # Omarchy-specific desktop configs (Hyprland)
 ├── pacman/                # Arch Linux official repository packages
 ├── yay/                   # Arch User Repository (AUR) helper scripts
 ├── cachy-gaming.sh        # Arch / CachyOS gaming bootstrap entrypoint
