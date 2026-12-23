@@ -18,10 +18,11 @@ The repository provides automated bootstrap entrypoints tailored for specific op
 | `macbook.sh` | macOS | Workstation | Installs Homebrew, command-line utilities, GUI apps (casks), and global NPM packages. |
 | `cachy-workstation.sh` | Arch Linux / CachyOS | Workstation | Updates the system and installs development tools, terminal utilities, desktop apps via Pacman, AUR packages via Yay, and global NPM packages. |
 | `cachy-gaming.sh` | Arch Linux / CachyOS | Gaming & Media | Installs gaming platforms (Steam, Lutris, Heroic), emulators (Dolphin, RetroArch), streaming tools (Sunshine, OBS Studio), controller utilities (xone), and dev tools. |
+| `omarchy-workstation.sh` | Arch Linux / Omarchy | Workstation | Updates the system and installs development tools, Kubernetes/cloud utilities, desktop apps via Pacman, AUR packages via Yay, and global NPM packages tailored for Omarchy. |
 | `fedora-workstation.sh` | Fedora Linux | Workstation | Updates the system and installs RPM packages via DNF, desktop applications from Flathub via Flatpak, standalone tools via curl, and global NPM packages. |
 
 > [!WARNING]
-> Both `cachy-workstation.sh` and `cachy-gaming.sh` will automatically reboot the machine upon successful completion.
+> `cachy-workstation.sh`, `cachy-gaming.sh`, and `omarchy-workstation.sh` will automatically reboot the machine upon successful completion.
 
 ---
 
@@ -43,6 +44,7 @@ To avoid monolithic, inflexible setups, software installations are split into in
 ├── cachy-workstation.sh   # Arch / CachyOS workstation bootstrap entrypoint
 ├── fedora-workstation.sh  # Fedora workstation bootstrap entrypoint
 ├── macbook.sh             # macOS bootstrap entrypoint
+├── omarchy-workstation.sh # Arch / Omarchy workstation bootstrap entrypoint
 ├── mise.toml              # Tool version configuration and task runner
 └── hk.pkl                 # Pre-commit hooks and repo lint configuration
 ```
