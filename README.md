@@ -147,7 +147,7 @@ Tool versions are pinned in [`mise.toml`](file:///Users/josephking/Code/projects
 
 Automated workflows in `.github/workflows/` validate every change using reusable workflows from [`joeckr/ci-templates`](https://github.com/joeckr/ci-templates):
 
-- **Lint Scan** (`lint.yml`): Runs `actionlint`, `commitlint` (enforcing [Conventional Commits](https://www.conventionalcommits.org/)), and `shellcheck`.
+- **Lint Scan** (`lint.yml`): Runs `arbitre`, `commitlint` (enforcing [Conventional Commits](https://www.conventionalcommits.org/)), and `shellcheck`.
 - **Security Audit** (`security.yml`): Runs `betterleaks` for secret detection and `zizmor` for GitHub Actions workflow auditing.
 - **Automated Releases** (`release.yml`): Publishes semantic releases and updates changelogs upon merging to `main`.
 
