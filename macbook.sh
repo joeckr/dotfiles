@@ -5,7 +5,7 @@ echo "After installation this machine WILL restart"
 cd brew || exit
 sh brew.sh
 
-sh actionlint.sh
+sh arbitre.sh
 sh ansible.sh
 sh antigravity.sh
 sh awscli.sh

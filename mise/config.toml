@@ -1,0 +1,27 @@
+[hooks]
+cd = """
+root=$(git rev-parse --show-toplevel 2>/dev/null || pwd)
+[ -f "$root/mise.toml" ] || exit 0
+grep -qE '^[[:space:]]*enter[[:space:]]*=' "$root/mise.toml" && exit 0
+
+hash_stream() {
+  if command -v sha256sum >/dev/null 2>&1; then
+    sha256sum | awk '{print $1}'
+  else
+    shasum -a 256 | awk '{print $1}'
+  fi
+}
+
+key=$(printf '%s' "$root" | hash_stream)
+stamp_dir="${XDG_CACHE_HOME:-$HOME/.cache}/mise-auto-install"
+stamp="$stamp_dir/$key"
+sig=$(cat "$root/mise.toml" "$root/hk.pkl" 2>/dev/null | hash_stream)
+
+[ -f "$stamp" ] && [ "$(cat "$stamp")" = "$sig" ] && exit 0
+mise tasks ls --local 2>/dev/null | grep -qE '^install([[:space:]]|$)' || exit 0
+
+mkdir -p "$stamp_dir"
+if mise run install; then
+  printf '%s\n' "$sig" > "$stamp"
+fi
+"""

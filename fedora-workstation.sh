@@ -74,7 +74,7 @@ sh slack.sh
 
 cd ../curl || exit
 
-sh actionlint.sh
+sh arbitre.sh
 sh betterleaks.sh
 sh hk.sh
 sh oc.sh

@@ -20,7 +20,7 @@ sh helm.sh
 
 cd ../curl || exit
 
-sh actionlint.sh
+sh arbitre.sh
 sh agy.sh
 sh hk.sh
 sh oc.sh
