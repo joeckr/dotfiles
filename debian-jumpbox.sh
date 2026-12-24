@@ -21,6 +21,7 @@ sh helm.sh
 cd ../curl || exit
 
 sh actionlint.sh
+sh agy.sh
 sh hk.sh
 sh oc.sh
 sh opencode.sh
