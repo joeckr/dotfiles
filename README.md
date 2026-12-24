@@ -49,6 +49,7 @@ To avoid monolithic, inflexible setups, software installations are split into in
 ├── fedora-workstation.sh  # Fedora workstation bootstrap entrypoint
 ├── macbook.sh             # macOS bootstrap entrypoint
 ├── omarchy-workstation.sh # Arch / Omarchy workstation bootstrap entrypoint
+├── sync-github-repos.sh   # Clone and update owned GitHub repositories
 ├── mise.toml              # Tool version configuration and task runner
 └── hk.pkl                 # Pre-commit hooks and repo lint configuration
 ```
@@ -67,6 +68,24 @@ sh pacman/neovim.sh
 # Install Obsidian via Flatpak on Fedora
 sh flatpak/obsidian.sh
 ```
+
+### Syncing GitHub Repositories
+
+Install Git and the GitHub CLI, and authenticate with `gh auth login`, then run:
+
+```sh
+sh sync-github-repos.sh
+```
+
+The script creates `~/Work` if needed and clones all non-archived repositories
+owned by the authenticated GitHub account, including private repositories
+accessible to it. On subsequent runs, it fetches and prunes `origin` and
+fast-forwards each repository's default branch. If a repository is checked out
+to another branch (such as a PR branch under review) or a detached `HEAD`, it
+fast-forwards the default branch in place without switching away. Dirty
+directories and empty repositories are skipped with a warning; mismatched
+remotes or branches requiring a merge are reported as errors. Archived and
+organization-owned repositories are not included.
 
 ---
 
