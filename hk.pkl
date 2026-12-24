@@ -8,7 +8,7 @@ steps {
   ["check-added-large-files"] = Builtins.check_added_large_files
   ["forbid-submodules"] = Builtins.forbid_submodules
   ["shellcheck"] = Builtins.shellcheck
-  ["actionlint"] = Builtins.actionlint
+  ["arbitre"] = Builtins.arbitre
   ["zizmor"] = Builtins.zizmor
   ["betterleaks"] = Builtins.betterleaks
   ["tombi"] = Builtins.tombi

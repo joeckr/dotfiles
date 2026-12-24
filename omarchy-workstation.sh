@@ -7,7 +7,6 @@ sudo pacman -Syu --noconfirm
 
 # Pacman installation scripts
 cd pacman || exit
-sh actionlint.sh    # GitHub Actions workflow linter
 sh ansible.sh       # IT automation and configuration management
 sh aws-cli.sh       # AWS CLI
 sh chromium.sh      # Browser of choice for debugging/testing
@@ -71,6 +70,10 @@ sh pkl.sh           # Apple's Pkl configuration language
 sh rust-desk.sh     # Remote desktop software
 sh slack.sh         # Team messaging
 sh vscode.sh        # Visual Studio Code IDE
+
+# Standalone tools via curl/mise
+cd ../curl || exit
+sh arbitre.sh       # GitHub Actions workflow linter
 
 # NPM packages
 cd ../npm || exit

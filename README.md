@@ -119,7 +119,7 @@ This repository uses [mise](https://mise.jdx.dev/) for managing tool runtimes an
 
 Tool versions are pinned in [`mise.toml`](file:///Users/josephking/Code/projects/dotfiles/mise.toml):
 
-- **actionlint**: GitHub Actions workflow linter
+- **arbitre**: GitHub Actions workflow linter
 - **betterleaks**: Secrets detection
 - **hk**: Fast Git hooks manager and runner
 - **pkl**: Apple's Pkl configuration language evaluator

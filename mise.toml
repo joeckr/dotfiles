@@ -1,6 +1,6 @@
 [tools]
 betterleaks = "latest"
-actionlint = "latest"
+arbitre = "latest"
 shellcheck = "latest"
 zizmor = "latest"
 hk = "latest"
