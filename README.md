@@ -20,6 +20,7 @@ The repository provides automated bootstrap entrypoints tailored for specific op
 | `cachy-gaming.sh` | Arch Linux / CachyOS | Gaming & Media | Installs gaming platforms (Steam, Lutris, Heroic), emulators (Dolphin, RetroArch), streaming tools (Sunshine, OBS Studio), controller utilities (xone), and dev tools. |
 | `omarchy-workstation.sh` | Arch Linux / Omarchy | Workstation | Updates the system and installs development tools, Kubernetes/cloud utilities, desktop apps via Pacman, AUR packages via Yay, and global NPM packages tailored for Omarchy. |
 | `fedora-workstation.sh` | Fedora Linux | Workstation | Updates the system and installs RPM packages via DNF, desktop applications from Flathub via Flatpak, standalone tools via curl, and global NPM packages. |
+| `debian-jumpbox.sh` | Debian (Raspberry Pi 5, arm64) | Jump Box | Headless SSH/tmux box for testing and reviewing homelab PRs: installs apt packages, `gh`, Node.js, kubectl/helm/Talos/oc tooling, Podman (with `docker` CLI compatibility), and Gemini CLI (sign in with Google to use an AI Pro subscription). |
 
 > [!WARNING]
 > `cachy-workstation.sh`, `cachy-gaming.sh`, and `omarchy-workstation.sh` will automatically reboot the machine upon successful completion.
@@ -32,6 +33,7 @@ To avoid monolithic, inflexible setups, software installations are split into in
 
 ```text
 .
+├── apt/                   # Debian native packages and repository setups
 ├── brew/                  # macOS Homebrew formulas and casks
 ├── containers/            # Container engine configs (rootless / hardened image testing)
 ├── curl/                  # Standalone binary installer scripts (hk, zed)
@@ -42,6 +44,7 @@ To avoid monolithic, inflexible setups, software installations are split into in
 ├── yay/                   # Arch User Repository (AUR) helper scripts
 ├── cachy-gaming.sh        # Arch / CachyOS gaming bootstrap entrypoint
 ├── cachy-workstation.sh   # Arch / CachyOS workstation bootstrap entrypoint
+├── debian-jumpbox.sh      # Debian Raspberry Pi 5 jump box bootstrap entrypoint
 ├── fedora-workstation.sh  # Fedora workstation bootstrap entrypoint
 ├── macbook.sh             # macOS bootstrap entrypoint
 ├── omarchy-workstation.sh # Arch / Omarchy workstation bootstrap entrypoint
