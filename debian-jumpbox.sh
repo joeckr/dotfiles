@@ -33,4 +33,4 @@ cd ../npm || exit
 
 sh gemini-cli.sh
 
-echo "Done. Next steps: 'gh auth login', then run 'gemini' and choose 'Sign in with Google'."
+echo "Done. Next steps: 'gh auth login', run 'sh sync-github-repos.sh', then run 'gemini' and choose 'Sign in with Google'."
