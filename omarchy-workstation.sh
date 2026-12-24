@@ -40,6 +40,7 @@ sh podman.sh        # Container things. I use primarily to test helm charts and 
 sh pytest.sh        # Python testing framework
 sh python.sh        # Python programming language
 sh retroarch.sh     # RetroArch emulator
+sh rpi-imager.sh    # Raspberry Pi Imaging Utility
 sh rust.sh          # Rust programming language
 sh shellcheck.sh    # Shell script static analysis
 sh talosctl.sh      # Talos Container Platform
